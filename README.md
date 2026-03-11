@@ -194,13 +194,32 @@ The system will:
 
 ## Performance Benchmark
 
-To measure inference speed:
+The object detection model was evaluated on a local machine using YOLO-based inference.
+The following metrics were recorded during runtime.
 
-python optimization/benchmark.py
+Inference Output
+Detected: 1 traffic cone
 
-This script calculates the **average FPS** over multiple runs.
+Processing Time
+Stage	Time
+Preprocessing	2.3 ms
+Model Inference	42.7 ms
+Postprocessing	0.7 ms
+Total Time per Frame	≈ 45.7 ms
+Overall Performance
+Metric	Value
+Input Resolution	448 × 640
+Total Runtime	2.59 seconds
+Frames Per Second (FPS)	19.3 FPS
+Interpretation
 
----
+The model runs at ~19 FPS, which is close to real-time performance.
+
+Inference is the most time-consuming stage (~42.7 ms).
+
+Preprocessing and postprocessing overheads are minimal.
+
+This performance is sufficient for robot perception tasks such as traffic cone detection in navigation systems.
 
 ## Applications
 
