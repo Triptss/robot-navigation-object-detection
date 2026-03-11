@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['traffic cone']
+
+roboflow:
+  workspace: traffic-cone-8c5sf
+  project: traffic-cone-public
+  version: 1
+  license: Public Domain
+  url: https://universe.roboflow.com/traffic-cone-8c5sf/traffic-cone-public/dataset/1
