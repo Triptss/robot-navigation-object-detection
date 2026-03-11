@@ -154,16 +154,17 @@ This demonstrates that the system can run **close to real-time on standard hardw
 
 ## Installation
 
+## Installation
+
 Clone the repository:
 
 git clone <repository-link>
+
 cd Object_Detection_Robot
 
 Install dependencies:
 
-pip install ultralytics opencv-python torch
-
----
+pip install -r requirements.txt
 
 ## Training the Model
 
